@@ -1,0 +1,135 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#667eea,#764ba2,#ff6a00,#ee0979);
+background-size:400% 400%;
+animation:gradient 10s ease infinite;
+}
+
+/* Background Animation */
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Glass Card */
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:15px;
+width:300px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+animation:fadeIn 1s ease;
+}
+
+/* Animation */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(-20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* Inputs */
+input{
+width:90%;
+padding:10px;
+margin:10px;
+border:none;
+border-radius:5px;
+outline:none;
+}
+
+/* Button */
+button{
+padding:10px 20px;
+background:#00c3ff;
+border:none;
+color:white;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#0086b3;
+transform:scale(1.05);
+}
+
+/* Links */
+a{
+color:white;
+text-decoration:none;
+display:block;
+margin-top:10px;
+}
+
+/* Error */
+.error{
+color:#ff4d4d;
+}
+/* Overlay full screen */
+.overlay{
+background:rgba(0,0,0,0.6);
+height:100vh;
+width:100%;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+
+/* Feedback container */
+.feedback-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+/* Feedback cards */
+.feedback-card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:20px;
+border-radius:15px;
+width:250px;
+color:white;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+animation:fadeIn 0.8s ease;
+transition:0.3s;
+}
+
+/* Hover effect */
+.feedback-card:hover{
+transform:translateY(-10px) scale(1.05);
+background:rgba(255,255,255,0.25);
+}
+
+/* Delete button */
+.delete-btn{
+display:inline-block;
+margin-top:10px;
+padding:8px 12px;
+background:red;
+color:white;
+border-radius:5px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.delete-btn:hover{
+background:darkred;
+}
+
+/* Fade animation */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
